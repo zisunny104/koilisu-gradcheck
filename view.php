@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html id="html" lang="zh-tw">
+<html id="html">
 
 <head>
     <meta charset="UTF-8">
@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tocas-ui/5.7.0/tocas.min.css"
         integrity="sha512-F4xj0Qcc6/jwQjpN70mZP1F5edUVg/WbWEYqUu1FEnvZFAg5IxvBAlNgji+6547uhPtaO14HmBdMhsZ19fHVSw=="
         crossorigin="anonymous">
-    <link rel="stylesheet" href="/koilisu/assets/a11y.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/tocas-ui/5.7.0/tocas.min.js"
         integrity="sha512-nzuAF7sDvUg8SagRIjY6B5mXfwuMW/3fOU/LITsIukL7PVzfN1srR+2GSfqYr53gRkq8B2y0Sb7Z66ZRMmtxdg=="
         crossorigin="anonymous"></script>
@@ -127,25 +126,25 @@
 </head>
 
 <body class="is-rounded">
-    <main class="main-content">
+    <div class="main-content">
         <div class="ts-container is-narrow has-vertically-padded-big">
             <div class="content">
-                <div class="ts-header is-huge is-icon is-heavy" role="heading" aria-level="1">
+                <div class="ts-header is-huge is-icon is-heavy">
                     <div class="ts-icon is-graduation-cap-icon"></div>
-                    畢業資格審查表下載工具 <span style="font-size:1rem;color:#888;">v1.0.2</span>
+                    畢業資格審查表下載工具 <span style="font-size:1rem;color:#888;">v1.0.0</span>
                 </div>
 
                 <div class="ts-box has-top-spaced-large" style="width: 100%">
                     <div class="ts-content">
                         <div class="ts-wrap is-vertical">
-                            <label class="ts-text is-label" for="seltxt">學號</label>
+                            <div class="ts-text is-label">學號</div>
                             <div class="ts-input is-start-icon is-underlined">
-                                <span class="ts-icon is-id-card-icon" aria-hidden="true"></span>
+                                <span class="ts-icon is-id-card-icon"></span>
                                 <input type="text" id="seltxt" placeholder="113151000"
                                     onchange="generateDownloadButtons()" onkeyup="generateDownloadButtons()">
                             </div>
 
-                            <div id="downloadButtons" class="download-buttons" aria-live="polite">
+                            <div id="downloadButtons" class="download-buttons">
                                 <!-- Download buttons will be generated here -->
                             </div>
                         </div>
@@ -153,10 +152,10 @@
                 </div>
             </div>
         </div>
-    </main>
+    </div>
 
     <!-- 開利手底部 -->
-    <footer class="ts-content is-secondary is-vertically-padded">
+    <div class="ts-content is-secondary is-vertically-padded">
         <div class="ts-container">
             <div class="ts-grid">
                 <div class="column is-fluid">
@@ -178,7 +177,7 @@
                     </div>
                 </div>
                 <div class="column is-end-aligned">
-                    <div class="ts-selection is-circular is-compact" role="radiogroup" aria-label="佈景主題切換">
+                    <div class="ts-selection is-circular is-compact">
                         <label class="item">
                             <input type="radio" name="theme" value="light" id="theme-light">
                             <div class="text">淺色</div>
@@ -195,7 +194,7 @@
                 </div>
             </div>
         </div>
-    </footer>
+    </div>
 
     <script>
     // 深淺色模式功能
