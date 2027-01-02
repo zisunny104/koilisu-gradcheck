@@ -132,7 +132,7 @@
             <div class="content">
                 <div class="ts-header is-huge is-icon is-heavy" role="heading" aria-level="1">
                     <div class="ts-icon is-graduation-cap-icon"></div>
-                    畢業資格審查表下載工具 <span class="ts-text is-secondary" style="font-size:1rem;">v1.0.1</span>
+                    畢業資格審查表下載工具 <span style="font-size:1rem;color:#888;">v1.0.2</span>
                 </div>
 
                 <div class="ts-box has-top-spaced-large" style="width: 100%">
@@ -160,11 +160,11 @@
         <div class="ts-container">
             <div class="ts-grid">
                 <div class="column is-fluid">
-                    <div class="ts-text is-small">
+                    <div class="ts-text is-description">
                         <a href="/koilisu/" style="color: inherit; text-decoration: none;">KoiLiSu 開利手</a> -
                         讓工具使用更順手的開放專案 | prjToka
                     </div>
-                    <div class="ts-text is-small">
+                    <div class="ts-text is-description">
                         Built with ❤️ using Tocas UI |
                         <a href="https://github.com/zisunny104/gradcheck" target="_blank" rel="noopener noreferrer"
                             style="display: inline-block; padding: 2px 8px; background: #24292f; color: white; text-decoration: none; border-radius: 6px; font-size: 0.85em; font-weight: 500; margin-left: 4px;">
