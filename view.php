@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html id="html">
+<html id="html" lang="zh-tw">
 
 <head>
     <meta charset="UTF-8">
@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tocas-ui/5.7.0/tocas.min.css"
         integrity="sha512-F4xj0Qcc6/jwQjpN70mZP1F5edUVg/WbWEYqUu1FEnvZFAg5IxvBAlNgji+6547uhPtaO14HmBdMhsZ19fHVSw=="
         crossorigin="anonymous">
+    <link rel="stylesheet" href="/koilisu/assets/a11y.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/tocas-ui/5.7.0/tocas.min.js"
         integrity="sha512-nzuAF7sDvUg8SagRIjY6B5mXfwuMW/3fOU/LITsIukL7PVzfN1srR+2GSfqYr53gRkq8B2y0Sb7Z66ZRMmtxdg=="
         crossorigin="anonymous"></script>
@@ -126,25 +127,25 @@
 </head>
 
 <body class="is-rounded">
-    <div class="main-content">
+    <main class="main-content">
         <div class="ts-container is-narrow has-vertically-padded-big">
             <div class="content">
-                <div class="ts-header is-huge is-icon is-heavy">
+                <div class="ts-header is-huge is-icon is-heavy" role="heading" aria-level="1">
                     <div class="ts-icon is-graduation-cap-icon"></div>
-                    畢業資格審查表下載工具 <span style="font-size:1rem;color:#888;">v1.0.0</span>
+                    畢業資格審查表下載工具 <span class="ts-text is-secondary" style="font-size:1rem;">v1.0.1</span>
                 </div>
 
                 <div class="ts-box has-top-spaced-large" style="width: 100%">
                     <div class="ts-content">
                         <div class="ts-wrap is-vertical">
-                            <div class="ts-text is-label">學號</div>
+                            <label class="ts-text is-label" for="seltxt">學號</label>
                             <div class="ts-input is-start-icon is-underlined">
-                                <span class="ts-icon is-id-card-icon"></span>
+                                <span class="ts-icon is-id-card-icon" aria-hidden="true"></span>
                                 <input type="text" id="seltxt" placeholder="113151000"
                                     onchange="generateDownloadButtons()" onkeyup="generateDownloadButtons()">
                             </div>
 
-                            <div id="downloadButtons" class="download-buttons">
+                            <div id="downloadButtons" class="download-buttons" aria-live="polite">
                                 <!-- Download buttons will be generated here -->
                             </div>
                         </div>
@@ -152,18 +153,18 @@
                 </div>
             </div>
         </div>
-    </div>
+    </main>
 
     <!-- 開利手底部 -->
-    <div class="ts-content is-secondary is-vertically-padded">
+    <footer class="ts-content is-secondary is-vertically-padded">
         <div class="ts-container">
             <div class="ts-grid">
                 <div class="column is-fluid">
-                    <div class="ts-text is-description">
+                    <div class="ts-text is-small">
                         <a href="/koilisu/" style="color: inherit; text-decoration: none;">KoiLiSu 開利手</a> -
                         讓工具使用更順手的開放專案 | prjToka
                     </div>
-                    <div class="ts-text is-description">
+                    <div class="ts-text is-small">
                         Built with ❤️ using Tocas UI |
                         <a href="https://github.com/zisunny104/gradcheck" target="_blank" rel="noopener noreferrer"
                             style="display: inline-block; padding: 2px 8px; background: #24292f; color: white; text-decoration: none; border-radius: 6px; font-size: 0.85em; font-weight: 500; margin-left: 4px;">
@@ -177,7 +178,7 @@
                     </div>
                 </div>
                 <div class="column is-end-aligned">
-                    <div class="ts-selection is-circular is-compact">
+                    <div class="ts-selection is-circular is-compact" role="radiogroup" aria-label="佈景主題切換">
                         <label class="item">
                             <input type="radio" name="theme" value="light" id="theme-light">
                             <div class="text">淺色</div>
@@ -194,7 +195,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </footer>
 
     <script>
     // 深淺色模式功能
